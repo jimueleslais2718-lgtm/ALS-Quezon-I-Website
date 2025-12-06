@@ -1,2 +1,2 @@
-# ALS-Quezon-I-Website
-Official ALS Quezon I Website
+# ALSWebsite
+A Website for ALS
